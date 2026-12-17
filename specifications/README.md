@@ -1,7 +1,7 @@
 ---
 title: "canada-social-insurance-number-with-specifications"
 identifier: canada-social-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

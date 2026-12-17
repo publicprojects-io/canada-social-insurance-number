@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/canada-social-insurance-number-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Social Insurance Number (SIN) of Canada: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

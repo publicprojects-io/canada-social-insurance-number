@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `canada_social_insurance_number`:
 
 ```sh
-zig fetch --save=canada_social_insurance_number https://github.com/publicprojects-io/canada-social-insurance-number/releases/download/implementations/zig/v0.1.0/canada-social-insurance-number-with-zig-0.1.0.tar.gz
+zig fetch --save=canada_social_insurance_number https://github.com/publicprojects-io/canada-social-insurance-number/releases/download/implementations/zig/v0.1.1/canada-social-insurance-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

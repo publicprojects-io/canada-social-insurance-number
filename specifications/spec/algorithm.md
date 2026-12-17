@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Social Insurance Number (SIN) (Canada)"
 identifier: canada-social-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -147,5 +147,5 @@ function luhn_valid(digits):
 
 ## Source
 
-The reference implementation is section `canada-social-insurance-number` of `generator/defs/canada-social-insurance-number/defs/rust.rs` in the Rust
+The reference implementation is section `canada-social-insurance-number` of `canada-social-insurance-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`canada-social-insurance-number`](https://github.com/publicprojects-io/canada-social-insurance-number/tree/main/implementations/rust).

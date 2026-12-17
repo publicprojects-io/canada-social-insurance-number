@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(canada_social_insurance_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Social Insurance Number (SIN) of Canada"
   HOMEPAGE_URL "https://github.com/publicprojects-io/canada-social-insurance-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

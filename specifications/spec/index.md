@@ -1,7 +1,7 @@
 ---
 title: "Specification: Social Insurance Number (SIN) (Canada)"
 identifier: canada-social-insurance-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Social Insurance Number (SIN) — Numéro d'assurance sociale (NAS) |
 | Country | Canada, ISO 3166 code `CA` |
 | Slug | `canada-social-insurance-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`canada-social-insurance-number`](https://github.com/publicprojects-io/canada-social-insurance-number/tree/main/implementations/rust) (Rust) |
 
