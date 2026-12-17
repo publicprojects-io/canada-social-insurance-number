@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/canada-social-insurance-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/canada-social-insurance-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/canada-social-insurance-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Social Insurance Number](https://en.wikipedia.org/wiki/Social_Insurance_Number)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`canada-social-insurance-number-c`](canada-social-insurance-number-c/) | [README](canada-social-insurance-number-c/README.md) | [spec](canada-social-insurance-number-c/spec/index.md) |
-| C++ | [`canada-social-insurance-number-cpp`](canada-social-insurance-number-cpp/) | [README](canada-social-insurance-number-cpp/README.md) | [spec](canada-social-insurance-number-cpp/spec/index.md) |
-| C# | [`canada-social-insurance-number-csharp`](canada-social-insurance-number-csharp/) | [README](canada-social-insurance-number-csharp/README.md) | [spec](canada-social-insurance-number-csharp/spec/index.md) |
-| Elixir | [`canada-social-insurance-number-elixir`](canada-social-insurance-number-elixir/) | [README](canada-social-insurance-number-elixir/README.md) | [spec](canada-social-insurance-number-elixir/spec/index.md) |
-| Go | [`canada-social-insurance-number-go`](canada-social-insurance-number-go/) | [README](canada-social-insurance-number-go/README.md) | [spec](canada-social-insurance-number-go/spec/index.md) |
-| Java | [`canada-social-insurance-number-java`](canada-social-insurance-number-java/) | [README](canada-social-insurance-number-java/README.md) | [spec](canada-social-insurance-number-java/spec/index.md) |
-| JavaScript | [`canada-social-insurance-number-javascript`](canada-social-insurance-number-javascript/) | [README](canada-social-insurance-number-javascript/README.md) | [spec](canada-social-insurance-number-javascript/spec/index.md) |
-| Kotlin | [`canada-social-insurance-number-kotlin`](canada-social-insurance-number-kotlin/) | [README](canada-social-insurance-number-kotlin/README.md) | [spec](canada-social-insurance-number-kotlin/spec/index.md) |
-| PHP | [`canada-social-insurance-number-php`](canada-social-insurance-number-php/) | [README](canada-social-insurance-number-php/README.md) | [spec](canada-social-insurance-number-php/spec/index.md) |
-| Python | [`canada-social-insurance-number-python`](canada-social-insurance-number-python/) | [README](canada-social-insurance-number-python/README.md) | [spec](canada-social-insurance-number-python/spec/index.md) |
-| Ruby | [`canada-social-insurance-number-ruby`](canada-social-insurance-number-ruby/) | [README](canada-social-insurance-number-ruby/README.md) | [spec](canada-social-insurance-number-ruby/spec/index.md) |
-| Rust | [`canada-social-insurance-number-rust`](canada-social-insurance-number-rust/) | [README](canada-social-insurance-number-rust/README.md) | [spec](canada-social-insurance-number-rust/spec/index.md) |
-| Swift | [`canada-social-insurance-number-swift`](canada-social-insurance-number-swift/) | [README](canada-social-insurance-number-swift/README.md) | [spec](canada-social-insurance-number-swift/spec/index.md) |
-| TypeScript | [`canada-social-insurance-number-typescript`](canada-social-insurance-number-typescript/) | [README](canada-social-insurance-number-typescript/README.md) | [spec](canada-social-insurance-number-typescript/spec/index.md) |
-| Zig | [`canada-social-insurance-number-zig`](canada-social-insurance-number-zig/) | [README](canada-social-insurance-number-zig/README.md) | [spec](canada-social-insurance-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/canada-social-insurance-number`](https://github.com/publicprojects-io/canada-social-insurance-number),
+administered by the `publicprojects-io/canada-social-insurance-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "canada-social-insurance-number"
+crate = "canada-social-insurance-number"
+owner_team = "publicprojects-io/canada-social-insurance-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["046 454 286", "ok"],
+    ["046 454 287", "checksum"],
+    ["046 454 28", "length"],
+    ["046 454 28A", "characters"],
+]
+
+[country]
+name = "Canada"
+name_en = "Canada"
+iso = "CA"
+
+[identifier]
+name = "Numéro d'assurance sociale (NAS)"
+name_en = "Social Insurance Number (SIN)"
+reference_title = "Social Insurance Number"
+reference_url = "https://en.wikipedia.org/wiki/Social_Insurance_Number"
+description = "Nine digits, usually displayed in three groups of three (NNN NNN NNN). The leading digit denotes the region of registration (1 Atlantic, 2-3 Quebec, 4-5 Ontario, 6 Prairies, 7 Pacific, 9 temporary residents), the following seven digits are a serial number, and the final digit is a Luhn (Modulus-10) check digit over the first eight."
+where_found = "Printed on the paper SIN confirmation letter issued by Service Canada; required for federal benefits, tax filing, and employment records."
+format = "Nine digits, usually displayed in three groups of three (NNN NNN NNN). The leading digit denotes the region of registration (1 Atlantic, 2-3 Quebec, 4-5 Ontario, 6 Prairies, 7 Pacific, 9 temporary residents), the following seven digits are a serial number, and the final digit is a Luhn (Modulus-10) check digit over the first eight."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateCanadaSocialInsuranceNumber"

@@ -1,0 +1,66 @@
+{
+  "identifier": "canada-social-insurance-number",
+  "crate": "canada-social-insurance-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "046 454 286",
+      "expected": "Ok",
+      "compact": "046454286"
+    },
+    {
+      "id": "TV-2",
+      "input": "046 454 287",
+      "expected": "Checksum",
+      "compact": "046454287"
+    },
+    {
+      "id": "TV-3",
+      "input": "046 454 28",
+      "expected": "Length",
+      "compact": "04645428"
+    },
+    {
+      "id": "TV-4",
+      "input": "046 454 28A",
+      "expected": "Characters",
+      "compact": "04645428A"
+    },
+    {
+      "id": "TV-5",
+      "input": "§46 454 286",
+      "expected": "Characters",
+      "compact": "§46454286"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "046 454 286",
+      "compact": "046454286"
+    },
+    {
+      "id": "CV-2",
+      "input": "046 454 287",
+      "compact": "046454287"
+    },
+    {
+      "id": "CV-3",
+      "input": "046 454 28",
+      "compact": "04645428"
+    },
+    {
+      "id": "CV-4",
+      "input": "046 454 28A",
+      "compact": "04645428A"
+    }
+  ]
+}
